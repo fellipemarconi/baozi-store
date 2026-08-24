@@ -1,0 +1,19 @@
+target/
+*.class
+
+# H2 database files
+data/
+*.db
+*.trace.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
